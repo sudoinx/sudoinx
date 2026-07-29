@@ -1,4 +1,3 @@
-```md
 # 👋 Hi, I'm sudoinx
 
 ### Software Developer from Ukraine 🇺🇦
@@ -86,4 +85,3 @@ Replace `sudoinx` below with your GitHub username.
 - GitHub: https://github.com/sudoinx
 
 ⭐ Thanks for visiting my profile!
-```
