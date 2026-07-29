@@ -1,28 +1,24 @@
-```markdown
+```md
 # 👋 Hi, I'm sudoinx
 
 ### Software Developer from Ukraine 🇺🇦
 
-I'm a software developer passionate about building useful applications, automation tools, and modern web experiences.
+I'm interested in software development and enjoy building useful applications and modern web interfaces.
 
-My current focus is **Python**, where I'm continuously improving my skills by building applications, creating Telegram bots, and working with REST APIs.
+Right now I'm focused on learning **Python**, creating small projects, working with APIs, and building Telegram bots. I also have experience in frontend development with **HTML**, **CSS**, and **React**.
 
-I also have experience in **Frontend Development**, building responsive and modern user interfaces with HTML, CSS, and React.
-
-I'm always looking for opportunities to learn new technologies, solve real-world problems, and grow as a developer. My long-term goal is to become a Full Stack Developer.
+I'm always trying to improve my skills by building real projects and learning something new.
 
 ---
 
 ## 🚀 About Me
 
-- 🐍 Learning Python through real projects
+- 🐍 Learning Python
 - 💻 Frontend Developer
 - 🤖 Building Telegram bots
-- 🔌 Working with REST APIs and third-party services
-- ⚛️ Creating user interfaces with React
-- 📚 Constantly learning and improving
-- 🎯 Interested in automation, artificial intelligence, and software development
-- ☕ Turning coffee into code
+- ⚛️ Working with React
+- 🔌 Exploring REST APIs
+- 📚 Learning through real projects
 
 ---
 
@@ -58,13 +54,12 @@ I'm always looking for opportunities to learn new technologies, solve real-world
 
 ---
 
-## 📈 Currently Learning
+## 🌱 Currently Learning
 
 - Python
-- REST API Integration
+- REST APIs
 - Telegram Bot Development
-- Artificial Intelligence
-- Algorithms & Data Structures
+- AI APIs
 - Clean Code
 
 ---
@@ -72,30 +67,23 @@ I'm always looking for opportunities to learn new technologies, solve real-world
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sudoinx&show_icons=true&theme=tokyonight&hide_border=true" height="170"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sudoinx&layout=compact&theme=tokyonight&hide_border=true" height="170"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=sudoinx&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sudoinx&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
 
-## 🏆 Goals for 2026
+## 🎯 Goals
 
-- Build several production-quality Python projects
-- Develop useful Telegram bots
+- Build more Python projects
 - Improve my React skills
 - Learn backend development
-- Build a strong portfolio
-- Land my first software developer job
+- Create a strong portfolio
+- Keep learning every day
 
 ---
 
-## 💡 Philosophy
-
-> **Write code that is simple, maintainable, and solves real problems.**
-
----
-
-## 📫 Connect
+## 📫 Contact
 
 - GitHub: **https://github.com/sudoinx**
 
