@@ -3,31 +3,35 @@
 
 ### Software Developer from Ukraine 🇺🇦
 
-I'm interested in software development and enjoy building useful applications and modern web interfaces.
+I'm a software developer passionate about building useful applications,
+automation tools, and modern web interfaces.
 
-Right now I'm focused on learning **Python**, creating small projects, working with APIs, and building Telegram bots. I also have experience in frontend development with **HTML**, **CSS**, and **React**.
+Currently, I'm focused on learning Python by building real projects,
+creating Telegram bots, and working with REST APIs.
 
-I'm always trying to improve my skills by building real projects and learning something new.
+I also have experience in frontend development and enjoy creating
+responsive and user-friendly interfaces with React.
 
----
+My long-term goal is to become a Full Stack Developer.
+
+------------------------------------------------------------------------
 
 ## 🚀 About Me
 
-- 🐍 Learning Python
+- 🐍 Learning Python through real projects
 - 💻 Frontend Developer
 - 🤖 Building Telegram bots
-- ⚛️ Working with React
-- 🔌 Exploring REST APIs
-- 📚 Learning through real projects
-
----
+- ⚛️ Building web applications with React
+- 📚 Constantly learning new technologies
+- 🎯 Interested in automation, AI, and software development
+- ☕ Turning coffee into code
 
 ## 🛠 Tech Stack
 
 ### Languages
 
 - Python
-- JavaScript
+- JavaScript (ES6+)
 - HTML5
 - CSS3
 
@@ -38,56 +42,48 @@ I'm always trying to improve my skills by building real projects and learning so
 
 ### Styling
 
-- CSS3
 - SCSS / Sass
+- Responsive Design
 - Flexbox
 - CSS Grid
-- Responsive Design
 
 ### Tools
 
 - Git
 - GitHub
-- Visual Studio Code
+- VS Code
 - npm
 - Figma
 
----
-
-## 🌱 Currently Learning
+## 📈 Currently Learning
 
 - Python
 - REST APIs
 - Telegram Bot Development
-- AI APIs
+- Artificial Intelligence
 - Clean Code
-
----
 
 ## 📊 GitHub Stats
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=sudoinx&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sudoinx&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+Replace `sudoinx` below with your GitHub username.
 
----
+## 🏆 Goals for 2026
 
-## 🎯 Goals
-
-- Build more Python projects
+- Build useful Python applications
+- Create more Telegram bots
 - Improve my React skills
 - Learn backend development
-- Create a strong portfolio
-- Keep learning every day
+- Build a strong portfolio
+- Land my first developer job
 
----
+## 💡 Philosophy
 
-## 📫 Contact
+> Write code that is simple to understand, easy to maintain,
+> and enjoyable to build.
 
-- GitHub: **https://github.com/sudoinx**
+## 📫 Connect
 
----
+- GitHub: https://github.com/sudoinx
 
 ⭐ Thanks for visiting my profile!
 ```
