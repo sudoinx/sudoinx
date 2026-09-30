@@ -1,87 +1,129 @@
 # 👋 Hi, I'm sudoinx
 
-### Software Developer from Ukraine 🇺🇦
+### Python Developer from Ukraine 🇺🇦
 
-I'm a software developer passionate about building useful applications,
-automation tools, and modern web interfaces.
+I'm a Python developer focused on building Telegram bots, automation tools, and applications that work with APIs.
 
-Currently, I'm focused on learning Python by building real projects,
-creating Telegram bots, and working with REST APIs.
+I learn Python by building real projects and solving practical problems instead of only studying theory.
 
-I also have experience in frontend development and enjoy creating
-responsive and user-friendly interfaces with React.
+Currently, I'm improving my backend development skills, working with databases, REST APIs, asynchronous Python, and bot development.
 
-My long-term goal is to become a Full Stack Developer.
+My goal is to grow as a Python Developer and eventually become a strong Backend Developer.
 
-------------------------------------------------------------------------
+---
 
 ## 🚀 About Me
 
-- 🐍 Learning Python through real projects
-- 💻 Frontend Developer
+- 🐍 Python Developer
 - 🤖 Building Telegram bots
-- ⚛️ Building web applications with React
-- 📚 Constantly learning new technologies
-- 🎯 Interested in automation, AI, and software development
-- ☕ Turning coffee into code
+- ⚙️ Creating automation tools
+- 🌐 Working with REST APIs
+- 🗄️ Working with databases
+- ⚡ Learning asynchronous programming
+- 🧠 Interested in AI and backend development
+- 📚 Constantly improving my Python skills
+- 🎯 Building real projects for my portfolio
+
+---
 
 ## 🛠 Tech Stack
 
-### Languages
+### Language
 
 - Python
-- JavaScript (ES6+)
-- HTML5
-- CSS3
 
-### Frontend
+### Telegram Bots
 
-- React
-- Vite
+- aiogram
+- python-telegram-bot
+- Telegram Bot API
 
-### Styling
+### Backend & APIs
 
-- SCSS / Sass
-- Responsive Design
-- Flexbox
-- CSS Grid
+- REST APIs
+- JSON
+- HTTP requests
+- Asyncio
+- API integrations
 
-### Tools
+### Databases
+
+- SQLite
+
+### Python Tools
+
+- python-dotenv
+- APScheduler
+- requests
+- async / await
+
+### Development Tools
 
 - Git
 - GitHub
-- VS Code
-- npm
-- Figma
+- PyCharm
+- Terminal
+- Docker
+
+---
+
+## 🤖 What I Build
+
+I mainly work on Python projects such as:
+
+- Telegram bots
+- Reminder bots
+- Currency bots
+- Movie search bots
+- API-based applications
+- Automation scripts
+- Database-driven bots
+- AI integrations
+- Background task systems
+
+---
 
 ## 📈 Currently Learning
 
-- Python
-- REST APIs
-- Telegram Bot Development
-- Artificial Intelligence
+- Advanced Python
+- Asyncio
+- Backend Development
+- REST API Development
+- Databases
+- Docker
+- Application Architecture
 - Clean Code
+- Artificial Intelligence
+- API Integration
 
-## 📊 GitHub Stats
+---
 
-Replace `sudoinx` below with your GitHub username.
+## 🎯 Goals for 2026
 
-## 🏆 Goals for 2026
-
-- Build useful Python applications
-- Create more Telegram bots
-- Improve my React skills
+- Improve my Python knowledge
+- Build more advanced Telegram bots
+- Create useful automation tools
 - Learn backend development
-- Build a strong portfolio
-- Land my first developer job
+- Improve my database skills
+- Build projects with external APIs
+- Learn better project architecture
+- Build a strong Python portfolio
+- Land my first Python Developer job
 
-## 💡 Philosophy
+---
 
-> Write code that is simple to understand, easy to maintain,
-> and enjoyable to build.
+## 💡 Development Philosophy
+
+> Build real projects.  
+> Write clean code.  
+> Learn by solving real problems.
+
+---
 
 ## 📫 Connect
 
-- GitHub: https://github.com/sudoinx
+- GitHub: [github.com/sudoinx](https://github.com/sudoinx)
+
+---
 
 ⭐ Thanks for visiting my profile!
